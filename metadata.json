@@ -1,0 +1,6 @@
+{
+  "name": "Fiz Money",
+  "description": "A comprehensive fintech expense tracking application to manage transactions, track person-based expenses, handle custom subcategories, and gain multi-dimensional insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
